@@ -1,0 +1,64 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.0.0
+MinimumVisualStudioVersion = 16.0.0.0
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MediaLibraryApp.Server", "Server\MediaLibraryApp.Server.csproj", "{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MediaLibraryApp.Client", "Client\MediaLibraryApp.Client.csproj", "{E25030D7-16E7-45DC-ABED-559E5C34A881}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MediaLibraryApp.Shared", "Shared\MediaLibraryApp.Shared.csproj", "{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Debug|x64.Build.0 = Debug|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Debug|x86.Build.0 = Debug|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Release|x64.ActiveCfg = Release|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Release|x64.Build.0 = Release|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Release|x86.ActiveCfg = Release|Any CPU
+		{E25030D7-16E7-45DC-ABED-559E5C34A881}.Release|x86.Build.0 = Release|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Debug|x64.Build.0 = Debug|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Debug|x86.Build.0 = Debug|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Release|x64.ActiveCfg = Release|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Release|x64.Build.0 = Release|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Release|x86.ActiveCfg = Release|Any CPU
+		{6A1664B7-C2AD-4D1C-80EC-B8641A26AB63}.Release|x86.Build.0 = Release|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Debug|x64.Build.0 = Debug|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Debug|x86.Build.0 = Debug|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Release|x64.ActiveCfg = Release|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Release|x64.Build.0 = Release|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Release|x86.ActiveCfg = Release|Any CPU
+		{4FDDADC5-E08D-4CD2-8B9D-3872FA291F78}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C54EBD0-0AE4-4EB8-9D1D-0F81B7D16DB9}
+	EndGlobalSection
+EndGlobal
